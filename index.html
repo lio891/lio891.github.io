@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>9Drive – instance personnelle</title>
+  <meta name="description" content="Instance personnelle et auto-hébergée de 9Drive, un gestionnaire de fichiers qui réunit plusieurs comptes Google Drive.">
+  <style>
+    :root { color-scheme: light dark; --fg: #1f2328; --muted: #59636e; --bg: #ffffff; --card: #f6f8fa; --accent: #4f46e5; --line: #d1d9e0; }
+    @media (prefers-color-scheme: dark) { :root { --fg: #e6edf3; --muted: #9198a1; --bg: #0d1117; --card: #151b23; --accent: #8b87ff; --line: #3d444d; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--fg); background: var(--bg); }
+    main { max-width: 720px; margin: 0 auto; padding: 56px 24px 72px; }
+    h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 8px; }
+    h2 { font-size: 1.2rem; margin: 36px 0 8px; }
+    .lead { color: var(--muted); font-size: 1.1rem; margin: 0 0 28px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; }
+    a { color: var(--accent); }
+    ul { padding-left: 1.2em; }
+    footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: .92rem; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>9Drive – instance personnelle</h1>
+  <p class="lead">Un gestionnaire de fichiers privé qui réunit plusieurs comptes Google Drive dans un seul espace.</p>
+
+  <div class="card">
+    <p style="margin:0">Cette instance de 9Drive est <strong>privée</strong>. Elle fonctionne sur l'ordinateur de son propriétaire et n'est utilisée que par lui, avec ses propres comptes Google. Ce n'est pas un service ouvert au public, et personne d'autre ne peut s'y inscrire.</p>
+  </div>
+
+  <h2>À quoi sert-elle&nbsp;?</h2>
+  <p>9Drive permet de voir et de gérer, depuis une seule interface, les fichiers de plusieurs comptes Google Drive appartenant à la même personne&nbsp;:</p>
+  <ul>
+    <li>afficher l'espace de stockage disponible sur chaque compte&nbsp;;</li>
+    <li>envoyer un fichier vers le compte qui a le plus de place&nbsp;;</li>
+    <li>parcourir, télécharger, renommer, déplacer, partager et supprimer des fichiers, à la demande de l'utilisateur.</li>
+  </ul>
+
+  <h2>Accès aux données Google</h2>
+  <p>Pour fonctionner, l'application demande l'accès à l'adresse e-mail et au profil de base du compte Google (pour identifier le compte connecté), ainsi qu'à Google Drive (pour gérer les fichiers). Ces données ne servent qu'à faire fonctionner 9Drive pour son propriétaire. Le détail figure dans les <a href="confidentialite.html">règles de confidentialité</a>.</p>
+
+  <h2>Logiciel utilisé</h2>
+  <p>Cette instance utilise le logiciel libre <a href="https://github.com/zenhosta/9drive">9Drive</a> (licence Apache 2.0), publié par Zenhosta. Elle n'est ni exploitée ni approuvée par Zenhosta.</p>
+
+  <footer>
+    <a href="confidentialite.html">Règles de confidentialité</a> ·
+    Contact&nbsp;: <span class="contact">le propriétaire de ce site, via son compte GitHub</span>
+  </footer>
+</main>
+<script>
+  (function () {
+    var h = location.hostname;
+    if (!/\.github\.io$/i.test(h)) return;
+    var user = h.split('.')[0];
+    document.querySelectorAll('.contact').forEach(function (el) {
+      el.innerHTML = 'le propriétaire de ce site, via son compte GitHub <a href="https://github.com/' + encodeURIComponent(user) + '">@' + user.replace(/[^a-z0-9-]/gi, '') + '</a>';
+    });
+  })();
+</script>
+</body>
+</html>

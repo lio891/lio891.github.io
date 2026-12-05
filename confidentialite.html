@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Règles de confidentialité – 9Drive (instance personnelle)</title>
+  <style>
+    :root { color-scheme: light dark; --fg: #1f2328; --muted: #59636e; --bg: #ffffff; --card: #f6f8fa; --accent: #4f46e5; --line: #d1d9e0; }
+    @media (prefers-color-scheme: dark) { :root { --fg: #e6edf3; --muted: #9198a1; --bg: #0d1117; --card: #151b23; --accent: #8b87ff; --line: #3d444d; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--fg); background: var(--bg); }
+    main { max-width: 720px; margin: 0 auto; padding: 56px 24px 72px; }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; }
+    h2 { font-size: 1.2rem; margin: 36px 0 8px; }
+    .lead { color: var(--muted); margin: 0 0 28px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; }
+    a { color: var(--accent); }
+    ul { padding-left: 1.2em; }
+    footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: .92rem; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Règles de confidentialité</h1>
+  <p class="lead">9Drive – instance personnelle · Dernière mise à jour&nbsp;: 5&nbsp;décembre&nbsp;2026</p>
+
+  <div class="card">
+    <p style="margin:0">Cette instance de 9Drive est privée. Elle fonctionne sur l'ordinateur de son propriétaire et n'est utilisée que par lui, avec ses propres comptes Google. Aucune autre personne n'utilise l'application, et aucune donnée n'est collectée auprès du public.</p>
+  </div>
+
+  <h2>1. Données Google utilisées</h2>
+  <p>Avec l'accord de l'utilisateur, donné sur l'écran de connexion Google, l'application accède à&nbsp;:</p>
+  <ul>
+    <li><strong>l'adresse e-mail et le profil de base</strong> (nom, photo) du compte Google, pour identifier le compte connecté et permettre la connexion&nbsp;;</li>
+    <li><strong>Google Drive</strong>, pour lire l'espace de stockage disponible, et pour lister, envoyer, télécharger, renommer, déplacer, partager et supprimer des fichiers, uniquement lorsque l'utilisateur le demande dans l'application.</li>
+  </ul>
+
+  <h2>2. Où sont conservées les données</h2>
+  <ul>
+    <li>Les informations nécessaires au fonctionnement (identifiants de connexion à Google, noms, tailles et emplacements des fichiers, dossiers créés dans l'application) sont enregistrées dans une base de données <strong>sur l'ordinateur du propriétaire</strong>. Les jetons d'accès Google y sont <strong>chiffrés</strong>.</li>
+    <li>Le contenu des fichiers n'est pas conservé sur cet ordinateur&nbsp;: il transite directement entre le navigateur de l'utilisateur et son Google Drive.</li>
+    <li>L'application n'est accessible que depuis cet ordinateur&nbsp;; elle n'est pas exposée sur Internet.</li>
+  </ul>
+
+  <h2>3. Partage des données</h2>
+  <p>Aucune donnée n'est vendue, louée, ni transmise à des tiers. Les données ne sont échangées qu'avec Google, pour effectuer les actions demandées par l'utilisateur. Elles ne servent ni à la publicité, ni à entraîner des modèles d'intelligence artificielle.</p>
+
+  <h2>4. Utilisation limitée</h2>
+  <p>L'utilisation par cette application des informations reçues des API Google, et leur transfert vers toute autre application, respectent le <a href="https://developers.google.com/terms/api-services-user-data-policy">Règlement sur les données utilisateur des services d'API Google</a>, y compris ses exigences d'utilisation limitée («&nbsp;Limited Use&nbsp;»).</p>
+
+  <h2>5. Durée de conservation et suppression</h2>
+  <ul>
+    <li>Les données sont conservées tant que le compte Google reste connecté à l'application.</li>
+    <li>L'accès de l'application à un compte Google peut être retiré à tout moment depuis la page <a href="https://myaccount.google.com/permissions">Applications tierces avec accès au compte</a>. Les jetons enregistrés deviennent alors inutilisables.</li>
+    <li>Supprimer la base de données de l'application, sur l'ordinateur du propriétaire, efface toutes les données qu'elle contient. Les fichiers déjà présents dans Google Drive ne sont pas touchés.</li>
+  </ul>
+
+  <h2>6. Contact</h2>
+  <p>Pour toute question sur ces règles&nbsp;: <span class="contact">le propriétaire de ce site, via son compte GitHub</span>.</p>
+
+  <footer>
+    <a href="index.html">Accueil</a> · Logiciel utilisé&nbsp;: <a href="https://github.com/zenhosta/9drive">9Drive</a> (licence Apache 2.0), sans lien avec l'exploitation de cette instance.
+  </footer>
+</main>
+<script>
+  (function () {
+    var h = location.hostname;
+    if (!/\.github\.io$/i.test(h)) return;
+    var user = h.split('.')[0];
+    document.querySelectorAll('.contact').forEach(function (el) {
+      el.innerHTML = 'le propriétaire de ce site, via son compte GitHub <a href="https://github.com/' + encodeURIComponent(user) + '">@' + user.replace(/[^a-z0-9-]/gi, '') + '</a>';
+    });
+  })();
+</script>
+</body>
+</html>
